@@ -185,29 +185,29 @@ const Info = () => {
   </div>
 
   <div className="hover-reveal-container">
-    <p className="info-section-header">Vibecheck- 
+    <p className="info-section-header">
 itinerary Platform</p>
     <img
       className="hover-reveal-image"
-      src="/images/vibecheck.webp"
+      src=""
       alt="Client testimonial"
     />
   </div>
 
  <div className="hover-reveal-container">
-    <p className="info-section-header">Mindful- Mental health site</p>
+    <p className="info-section-header">Mental health site</p>
     <img
       className="hover-reveal-image"
-      src="/images/mindful.webp"
+      src=""
       alt="Client testimonial"
     />
   </div>
 
  <div className="hover-reveal-container">
-    <p className="info-section-header">Devorbit- Freelance site</p>
+    <p className="info-section-header">Freelance site</p>
     <img
       className="hover-reveal-image"
-      src="/images/devorbit.webp"
+      src=""
       alt="Client testimonial"
     />
   </div>
